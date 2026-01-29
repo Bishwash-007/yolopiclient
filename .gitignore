@@ -1,0 +1,14 @@
+.venv/
+.git/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+build/
+develop-eggs/
+dist/
+
+coco_dataset/
+
+*.pt
